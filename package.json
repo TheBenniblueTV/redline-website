@@ -1,0 +1,13 @@
+{
+  "name": "redline-download-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Download website for the Redline Performance Center (Vercel + GitHub Releases)",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
